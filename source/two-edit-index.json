@@ -1,0 +1,14 @@
+{
+  "minimum_frequency": 1000,
+  "minimum_length": 6,
+  "maximum_length": 24,
+  "words": 6990,
+  "signatures": 258011,
+  "raw_bytes": 3220540,
+  "gzip_bytes": 2189866,
+  "sha256": "8aa94c5a6a94f179e5af7eb1b5f85df2cbb600d1ee86637f97182af47e1a299d",
+  "sources": [
+    "ru.txt.gz",
+    "ru-valid.dawg.gz"
+  ]
+}
